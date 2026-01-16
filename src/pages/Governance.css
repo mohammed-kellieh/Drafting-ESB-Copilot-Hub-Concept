@@ -1,0 +1,68 @@
+.governance-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.governance-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: start;
+}
+
+.main-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.guidelines-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: var(--spacing-lg);
+}
+
+.guidelines-card h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--color-primary);
+}
+
+.guidelines-card ul {
+    padding-left: var(--spacing-lg);
+    margin-top: var(--spacing-md);
+}
+
+.guidelines-card li {
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text);
+}
+
+.alert-card {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffffff 100%);
+    border: 1px solid #ffeeba;
+    border-radius: 8px;
+    padding: var(--spacing-lg);
+}
+
+.alert-card h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: #856404;
+    margin-bottom: var(--spacing-md);
+}
+
+.alert-card p {
+    color: #856404;
+    font-size: 0.95rem;
+}
+
+.alert-card a {
+    color: #856404;
+    text-decoration: underline;
+    font-weight: 600;
+}

@@ -1,0 +1,102 @@
+.prompt-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    transition: box-shadow 0.2s;
+}
+
+.prompt-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-color: var(--color-primary);
+}
+
+.prompt-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xs);
+}
+
+.badges {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.badge.department {
+    background-color: #e9ecef;
+    color: var(--color-text-muted);
+}
+
+.badge.category {
+    background-color: rgba(0, 166, 81, 0.1);
+    /* ESB Green tint */
+    color: var(--color-secondary);
+}
+
+.prompt-title {
+    font-size: 1.1rem;
+    margin: 0;
+    color: var(--color-text);
+}
+
+.prompt-scenario {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    font-style: italic;
+    margin-bottom: var(--spacing-sm);
+}
+
+.prompt-box {
+    background-color: #f8f9fa;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    padding: var(--spacing-md);
+    position: relative;
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: #212529;
+    white-space: pre-wrap;
+}
+
+.copy-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    transition: all 0.2s;
+}
+
+.copy-btn:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.prompt-explanation {
+    margin-top: var(--spacing-sm);
+    font-size: 0.85rem;
+    background-color: #fff8e1;
+    /* Light yellow */
+    padding: var(--spacing-sm);
+    border-radius: 4px;
+    border-left: 3px solid #ffc107;
+    color: #856404;
+}
